@@ -76,7 +76,7 @@ except Exception as e:
 # 데이터셋 경로 설정
 
 validation_dir = 'data_500/validation'
-test_dir = 'retrain/wr1'
+test_dir = 'data_retrain/wr1'
 
 # flow에서 image_dataset_from_directory로 바꿈 -> 속도 향상됨
 
